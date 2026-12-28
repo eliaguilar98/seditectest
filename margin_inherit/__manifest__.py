@@ -28,7 +28,7 @@ Ideal para equipos que trabajan con estrategias de precio basadas en márgenes c
     # always loaded
     'data': [
         # 'security/ir.model.access.csv',
-        'views/views.xml',
+        'views/sale_order_views.xml',
         'views/templates.xml',
     ],
     # only loaded in demonstration mode
